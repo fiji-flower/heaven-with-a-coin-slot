@@ -13,6 +13,28 @@ Live here: https://fiji-flower.github.io/heaven-with-a-coin-slot/
 
 These two links also sit at the top of the page, next to the title.
 
+## Ghost Claw //12I — Public Playtest
+
+Seraph Chassis S-01, build 012I. A title and marquee polish pass.
+
+### 01 // The title fits the width
+
+The name now sits beside a Japanese line, ふわふわキャッチャー, with a small star on each side. On a wide screen the page measures both lines and shrinks them to fit the header, then adds letter spacing to fill the rest. A narrow screen keeps the normal size.
+
+### 02 // The marquee is a play button
+
+The marquee now shows **PLAY**, then **CLICK HERE**. Click it and the page moves you to the cabinet and puts the keyboard on the machine, so Space works at once. It does not drop the claw, so you never lose a run by clicking it.
+
+The old rotating slogans are gone from the marquee.
+
+### 03 // What stayed
+
+The claw, the three fingers, the modules, the 18 achievements, the journal, the settings gear, the phone controls and the sound are the same. Sound defaults are still 99% / 81% / 88% / 77%, with atmosphere at 85%. Your save keeps the same key.
+
+### 04 // Jump to the other labs
+
+Both jump buttons are back at the top of the page, next to the title.
+
 ## Ghost Claw //12A — Public Playtest
 
 Seraph Chassis S-01, build 012. This is the build we show to new players.
