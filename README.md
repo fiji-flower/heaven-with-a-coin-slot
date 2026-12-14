@@ -13,6 +13,58 @@ Live here: https://fiji-flower.github.io/heaven-with-a-coin-slot/
 
 These two links also sit at the top of the page, next to the title.
 
+## Ghost Claw //12A — Public Playtest
+
+Seraph Chassis S-01, build 012. This is the build we show to new players.
+
+### 01 // First visit
+
+A small card asks you to find a little ghost. "How to play" opens a short window with four steps.
+
+| Step | What it says |
+| --- | --- |
+| 01 · Aim | Move the claw with arrow keys, WASD or the arrow buttons. Tap the pile in Top view. |
+| 02 · Drop | Press Space or Drop & Grab. |
+| 03 · Discover | Achievements, modules and the field journal wait in the pockets. |
+| 04 · If Space does nothing | Click the claw machine once, then press Space again. The page needs the machine to focus. |
+
+Close the card and the page remembers it. A small "How to play" button stays above the crane controls.
+
+### 02 // Settings in a gear
+
+All the cabinet and sound settings now sit behind a small gear button. It is in the view bar, just after the mute audio button. Tap it to open the panel.
+
+The panel holds the ambient score, the cabinet shell, the engraving, and a new Display quality choice:
+
+| Choice | Effect |
+| --- | --- |
+| Original / full detail | Full resolution and frame rate. |
+| Light / lower render resolution | Smaller picture and fewer frames. Physics and records do not change. |
+
+The relic transmission atelier is gone. The four stat tiles are gone too: Resonance, Collection, Clean streak and Archive. The same numbers stay in the pockets, the modules and the achievements.
+
+### 03 // Phone controls
+
+On a narrow screen, a row of arrow buttons and a DROP button sits under the cabinet. The desk controls stay on wide screens.
+
+### 04 // Playtest station
+
+A fold-out in the field notes panel. It has three tools:
+
+- Export progress, to save a JSON file.
+- Import progress, to load one again.
+- Export playtest report, to save counts and your notes. The report does not hold your save file, and nothing uploads by itself.
+
+### 05 // Sound
+
+The page still starts sound at your first click or key press. Defaults: master 99%, mechanics 81%, fabrics 88%, chimes 77%. Atmosphere stays at 85%.
+
+Your save keeps the same key, so an existing collection carries over.
+
+### 06 // Jump to the other labs
+
+The two jump buttons are back at the top of the page, next to the title.
+
 ## Ghost Claw //11P — Pocket Archive
 
 Seraph Chassis S-01. The archive left the page and moved into the cabinet, where you can open it over the playfield.
