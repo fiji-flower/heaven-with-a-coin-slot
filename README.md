@@ -69,8 +69,22 @@ You can also pause the simulation and advance it in 1/30-second increments, allo
 
 I've included a servo compliance slider to experiment with how readily the fingers yield to resistance.
 
-## Kept from Laboratory 003
+## Laboratory 003 — what changed
 
-Original plushie models, cabinet aesthetic, Chromatic Resonance lighting, gravity and collisions, two-axis pendulum cable physics, claw tilting, motor acceleration and braking, variable cable length, and the difficulty presets.
+The 003 update added the cable physics. Steer the trolley, drop the cable, and watch the claw swing before it grips.
 
-Difficulty presets in the page: Practice, Arcade, Expert, plus Custom.
+| Feature | Status |
+| --- | --- |
+| Original plushie models | Preserved |
+| Chromatic Resonance lighting | Preserved |
+| Cabinet aesthetic | Preserved |
+| Gravity and collisions | Preserved |
+| Two-axis pendulum physics | ✦ New |
+| Claw tilting with cable swing | ✦ New |
+| Motor acceleration and braking | ✦ New |
+| Momentum-dependent gripping | ✦ New |
+| Variable cable length | ✦ New |
+| Live swing-angle meter | ✦ New |
+| Three difficulty presets | ✦ New |
+
+Difficulty presets in the page: Practice, Arcade, Expert, plus Custom. All of this stays in the 004 build.
