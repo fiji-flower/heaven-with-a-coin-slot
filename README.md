@@ -6,12 +6,11 @@ The updated claw machine lab. Same cabinet, same plushies, now with three indepe
 
 Live here: https://fiji-flower.github.io/heaven-with-a-coin-slot/
 
-## Jump to the other labs
+## Jump to the final lab
 
-- Ultimate Claw Unlock: https://fiji-flower.github.io/ultimate-claw-unlock/
-- Claw Physics Laboratory 001 (prototype): https://fiji-flower.github.io/claw-physics-laboratory/
+- Secret Plushie Lab: https://fiji-flower.github.io/secret-plushie-lab/
 
-These two links also sit at the top of the page, next to the title.
+This link also sits at the top of the page, next to the title. It is the only link on the page.
 
 ## Ghost Claw //12I — Public Playtest
 
@@ -33,7 +32,7 @@ The claw, the three fingers, the modules, the 18 achievements, the journal, the 
 
 ### 04 // Jump to the other labs
 
-Both jump buttons are back at the top of the page, next to the title.
+A jump button sits at the top of the page, next to the title. The page now has one button only: Secret Plushie Lab.
 
 ## Ghost Claw //12A — Public Playtest
 
