@@ -1,6 +1,6 @@
 # Heaven with a Coin Slot — Update
 
-The updated claw machine lab. Same cabinet, same plushies, now with three independent fingers, an Engineering Mode, expressive jaw motion, and procedural sound.
+The updated claw machine lab. Same cabinet, same plushies, now with three independent fingers, an Engineering Mode, expressive jaw motion, procedural sound, an achievement archive and one-catch assist modules.
 
 `index.html` is one self-contained page with no build step and no dependency. Steer the trolley, drop the cable, and watch the claw swing before it grips.
 
@@ -12,6 +12,47 @@ Live here: https://fiji-flower.github.io/heaven-with-a-coin-slot/
 - Claw Physics Laboratory 001 (prototype): https://fiji-flower.github.io/claw-physics-laboratory/
 
 These two links also sit at the top of the page, next to the title.
+
+## Ghost Claw //06 — 01 // Achievement archive
+
+The cabinet now remembers what you catch. Milestones save on your own browser and stay after a restock or a new visit.
+
+Only standard Arcade or Expert pile attempts count. Isolated experiments and custom tuning are free practice and do not fill the archive.
+
+| Milestone | Requirement |
+| --- | --- |
+| ✧ First contact | Recover your first prize. |
+| ◇ Three little miracles | Recover three different species. |
+| ✿ A heaven of your own | Recover all five species. |
+| ⌬ Ghost in the machine | Win an unassisted Expert catch. |
+| ↗ In the groove | Win three unassisted catches in a row. |
+| ☽ Persistence of connection | Win unassisted after three eligible misses in a row. |
+| ∿ Pendulum whisperer | Win unassisted after a drop at a swing angle of 15° or more. |
+| △ Trinity contact | Win unassisted after a three-jaw grip. |
+| ⚡ Resonance activated | Recover a prize with a module armed. |
+
+### 02 // Resonance modules
+
+Small one-catch assists. You get 2 credits for each eligible recovered prize, and the save starts with 3. You can arm one module per drop. Select it again to cancel before you drop.
+
+| Module | Cost | Effect |
+| --- | --- | --- |
+| ∿ Tide Anchor | 2 credits | Extra cable damping while armed and through the catch. |
+| ◎ Halo Lock | 2 credits | 38% more grip capacity for the next drop. |
+| ↗ Soft Ascension | 1 credit | Slower ascent and chute travel, so the load changes less. |
+
+### 03 // Sound defaults
+
+Sound is on by default and starts with your first click or key press. The mixer keeps the same levels as 005.
+
+| Audio channel | Default |
+| --- | --- |
+| Master volume | 99% |
+| Mechanical sounds | 81% |
+| Fabric and impacts | 88% |
+| Reward chimes | 77% |
+
+There is also an Erase arcade record button, if you want a clean archive.
 
 ## Ghost Claw //05 — 01 // The mechanical orchestra
 
