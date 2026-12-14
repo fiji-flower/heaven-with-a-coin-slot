@@ -1,6 +1,6 @@
 # Heaven with a Coin Slot — Update
 
-The updated claw machine lab. Same cabinet, same plushies, now with three independent fingers, an Engineering Mode, and more expressive jaw motion.
+The updated claw machine lab. Same cabinet, same plushies, now with three independent fingers, an Engineering Mode, expressive jaw motion, and procedural sound.
 
 `index.html` is one self-contained page with no build step and no dependency. Steer the trolley, drop the cable, and watch the claw swing before it grips.
 
@@ -12,6 +12,69 @@ Live here: https://fiji-flower.github.io/heaven-with-a-coin-slot/
 - Claw Physics Laboratory 001 (prototype): https://fiji-flower.github.io/claw-physics-laboratory/
 
 These two links also sit at the top of the page, next to the title.
+
+## Ghost Claw //05 — 01 // The mechanical orchestra
+
+Rather than using prerecorded sound effects, I've implemented procedural audio synthesis. The machine generates sounds in response to its physical behavior.
+
+| Physical event | Acoustic expression |
+| --- | --- |
+| Trolley acceleration | Rising electric motor harmonics |
+| Braking | Descending mechanical whine |
+| Cable oscillation | Metallic friction and creaking |
+| Claw descent | Soft, low-frequency winch |
+| Claw retrieval | Higher-pitched winch |
+| Individual finger movement | Distinct servo voices |
+| Contact resistance | Mechanical clicks |
+| Increasing pressure | Strained harmonic frequencies |
+| Plushie slipping | Fabric friction |
+| Plushie collision | Soft, force-dependent thumps |
+| Grip acquisition | Subtle confirmation tone |
+| Failed retrieval | Three descending notes |
+| Successful retrieval | Layered chromatic victory melody |
+
+The important distinction is that the physics drives the sound. A struggling claw should sound different from a claw that is operating effortlessly.
+
+### 02 // Three fingers, three voices
+
+Each finger now occupies its own frequency range and stereo position.
+
+| Finger | Base frequency | Stereo position | Character |
+| --- | --- | --- | --- |
+| 💜 F01 — Lavender | 215 Hz | Left | Deep, mechanical |
+| 🩵 F02 — Cyan | 287 Hz | Center | Clear, electric |
+| 🩷 F03 — Rose | 365 Hz | Right | Bright, delicate |
+
+As pressure increases, additional harmonics emerge. When a finger struggles, its sound becomes more pronounced, accompanied by a subtle pulsation in its stress coloration.
+
+I want experienced players to eventually recognize an unstable grip just by listening.
+
+### 03 // Acoustic Engineering Interface
+
+I've added a dedicated sound laboratory to the engineering panel.
+
+You can independently adjust:
+
+| Audio channel | Default |
+| --- | --- |
+| Master volume | 99% |
+| Mechanical sounds | 81% |
+| Fabric and impacts | 88% |
+| Reward chimes | 77% |
+
+There are also live synthesis activity meters for the motor, cable, each individual finger, fabric and chimes.
+
+My favorite addition is the audition feature. You can isolate individual sounds and listen to them without repeatedly attempting a catch. There is also a full signature-catch preview that sequences the mechanical sounds into the victory melody.
+
+### 04 // The signature catch
+
+I want winning a Ghost Claw plushie to feel like a miniature celebration.
+
+The final recovery sequence now combines the mechanical release, plushie impact, an ascending five-note melody, layered harmonics and an iridescent recovery notification.
+
+The musical direction is somewhere between a vintage Japanese arcade machine, a delicate electronic music box and a little alien computer celebrating with you.
+
+Not obnoxious casino noises. Something unmistakably AngelMech.
 
 ## Ghost Claw //04B — 01 // Exaggerated articulation
 
