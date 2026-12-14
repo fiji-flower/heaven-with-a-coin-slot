@@ -1,6 +1,6 @@
 # Heaven with a Coin Slot — Update
 
-The updated claw machine lab. Same cabinet, same plushies, now with three independent fingers, an Engineering Mode, expressive jaw motion, procedural sound, 18 achievements, and a cabinet that moves.
+The updated claw machine lab. Same cabinet, same plushies, now with three independent fingers, an Engineering Mode, expressive jaw motion, procedural sound, 18 achievements, a field journal, and a cabinet that moves.
 
 `index.html` is one self-contained page with no build step and no dependency. Steer the trolley, drop the cable, and watch the claw swing before it grips.
 
@@ -12,6 +12,70 @@ Live here: https://fiji-flower.github.io/heaven-with-a-coin-slot/
 - Claw Physics Laboratory 001 (prototype): https://fiji-flower.github.io/claw-physics-laboratory/
 
 These two links also sit at the top of the page, next to the title.
+
+## Ghost Claw //11P — Pocket Archive
+
+Seraph Chassis S-01. The archive left the page and moved into the cabinet, where you can open it over the playfield.
+
+### 01 // Achievements, in a pocket
+
+H, or the Achievements button in the corner of the cabinet, opens the relic archive as a pocket over the machine. It holds the same 18 milestones and the live technique numbers in Engineering view. Escape closes it. A small dot marks the button while new achievements wait.
+
+### 02 // The field journal
+
+J, or the Field Journal button, opens a new journal with two pages. It works the same way: Escape closes it, and a dot marks a new discovery.
+
+Discoveries are eight ways to play. You find one by doing it, not by reading it. A missed catch can find one too. The hint stays hidden until you find it, and Engineering view then shows the exact rule and the physics behind it.
+
+| Discovery | What it asks of you |
+| --- | --- |
+| ∿ The Slingshot | Swing into a plushie instead of dropping straight down. |
+| ⊙ Stillwater | Build a swing, let the claw settle, then drop. |
+| ⤨ Counterwave | Steer at the right moment to take energy out of the swing. |
+| ♡ The Shepherd | Nudge a plushie into a new spot even when you miss. |
+| ⌬ Domino | Push one plushie so it moves a neighbor. |
+| ↗ The Drift | Approach a plushie diagonally as the claw descends. |
+| ✧ Feather Touch | Carry a plushie gently, even if it later slips. |
+| △ The Recovery | Watch a strained grip settle back into safe support. |
+
+Personal bests keep your own records in Arcade and Expert. Five records, and the best plushie for each.
+
+| Record | Measure |
+| --- | --- |
+| ∿ Wildest Catch | Biggest swing when you dropped and won. |
+| ♡ Gentlest Catch | Lowest average grip strain on a winning carry. |
+| ☽ Longest Retrieval | Longest drop to prize journey that ended in a win. |
+| ⚡ Closest Call | Highest grip strain you survived on a win. |
+| ⊙ Steadiest Lift | Smallest average swing while lifting a prize. |
+
+Records start with this build. Your collection, achievements and module history stay, as long as the browser keeps the same local save.
+
+### 03 // Prize return
+
+A win now shows the plushie on its own, with a small return animation. Drag it to turn it, or use the arrow keys. Press Continue when you are done and the cabinet comes back.
+
+### 04 // Controls
+
+| Key | Action |
+| --- | --- |
+| ← ↑ ↓ → | Move the trolley |
+| Space | Drop and grab |
+| Drag / scroll | Orbit and zoom the view |
+| R | Restock |
+| M | Modules |
+| H | Achievements |
+| J | Journal |
+
+### 05 // What stayed
+
+The living cabinet, the seven modules and their fusion recipes, the 18 milestones, the relic transmission atelier and the procedural sound engine are all still here. Sound still arms itself: it starts at your first click or key press. The volume defaults are the same as before.
+
+| Audio channel | Default |
+| --- | --- |
+| Master volume | 99% |
+| Mechanical sounds | 81% |
+| Fabric and impacts | 88% |
+| Reward chimes | 77% |
 
 ## Ghost Claw //10N.5 — Nacre Neural Current
 
