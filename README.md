@@ -1,6 +1,6 @@
 # Heaven with a Coin Slot — Update
 
-The updated claw machine lab. Same cabinet, same plushies, now with three independent fingers and an Engineering Mode.
+The updated claw machine lab. Same cabinet, same plushies, now with three independent fingers, an Engineering Mode, and more expressive jaw motion.
 
 `index.html` is one self-contained page with no build step and no dependency. Steer the trolley, drop the cable, and watch the claw swing before it grips.
 
@@ -12,6 +12,19 @@ Live here: https://fiji-flower.github.io/heaven-with-a-coin-slot/
 - Claw Physics Laboratory 001 (prototype): https://fiji-flower.github.io/claw-physics-laboratory/
 
 These two links also sit at the top of the page, next to the title.
+
+## Ghost Claw //04B — 01 // Exaggerated articulation
+
+The jaws now read as mechanisms under load, not as smooth motors. The movement is slowed and staged so you can see each stage.
+
+| Behavior | 004B improvement |
+| --- | --- |
+| Finger closure | Staggered movement with a 160 ms delay between fingers. |
+| Resistance | More pronounced hesitation upon contact. |
+| Mechanical recoil | Fingers visibly yield outward under excessive pressure. |
+| Contact memory | Fingers briefly retain resistance instead of immediately snapping inward. |
+| Release | Fingers open sequentially in reverse order. |
+| Pressure | Metal coloration visibly changes under stress. |
 
 ## Ghost Claw //04 — The Anatomy of a Mechanical Grip
 
