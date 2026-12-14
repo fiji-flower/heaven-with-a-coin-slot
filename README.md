@@ -12,6 +12,32 @@ Live here: https://fiji-flower.github.io/heaven-with-a-coin-slot/
 
 This link also sits at the top of the page, next to the title. It is the only link on the page.
 
+## Ghost Claw //12J — Public Playtest
+
+Seraph Chassis S-01, build 012J. A masthead and cabinet pass.
+
+### 01 // A quieter masthead
+
+The title and the Japanese line ふわふわキャッチャー now share one size. The page adds letter spacing until the row is full, so there is no empty gap in the middle. The small ✧ and ⟡ marks stay at the ends.
+
+The build line and the "Cabinet / Free play" line are gone from the header. They now sit in a small release footer at the bottom of the page.
+
+### 02 // The marquee works as a button
+
+The marquee shows **PLAY**, then **CLICK HERE**, and swaps every few seconds. Press it and the page moves you to the cabinet with the keyboard on the machine. It does not drop the claw, so a stray click costs nothing.
+
+### 03 // A see-through cabinet panel
+
+The cabinet panel is now really see-through, with no separate artwork behind it. The glass marquee and the panel share one quiet surface.
+
+### 04 // What stayed
+
+The claw, the three fingers, the modules, the 18 achievements, the journal, the settings gear and the phone controls are the same. Sound defaults are still 99% / 81% / 88% / 77%, with atmosphere at 85%. Your save keeps the same key.
+
+### 05 // One link
+
+The top of the page has one jump button: Secret Plushie Lab. It points to https://fiji-flower.github.io/secret-plushie-lab/.
+
 ## Ghost Claw //12I — Public Playtest
 
 Seraph Chassis S-01, build 012I. A title and marquee polish pass.
