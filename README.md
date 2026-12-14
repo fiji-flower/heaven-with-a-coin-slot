@@ -70,12 +70,15 @@ A win now shows the plushie on its own, with a small return animation. Drag it t
 
 The living cabinet, the seven modules and their fusion recipes, the 18 milestones, the relic transmission atelier and the procedural sound engine are all still here. Sound still arms itself: it starts at your first click or key press. The volume defaults are the same as before.
 
+This build adds an ambient score that plays under the machine. You can switch it off, and the Atmosphere slider sets its level at 85%. A Preview achievement button next to it shows the toast without earning the medal.
+
 | Audio channel | Default |
 | --- | --- |
 | Master volume | 99% |
 | Mechanical sounds | 81% |
 | Fabric and impacts | 88% |
 | Reward chimes | 77% |
+| Atmosphere (ambient score) | 85% |
 
 ## Ghost Claw //10N.5 — Nacre Neural Current
 
