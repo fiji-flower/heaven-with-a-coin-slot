@@ -1,6 +1,6 @@
 # Heaven with a Coin Slot — Update
 
-The updated claw machine lab. Same cabinet, same plushies, now with three independent fingers, an Engineering Mode, expressive jaw motion, procedural sound, an achievement archive and one-catch assist modules.
+The updated claw machine lab. Same cabinet, same plushies, now with three independent fingers, an Engineering Mode, expressive jaw motion, procedural sound, 18 achievements, and a cabinet that moves.
 
 `index.html` is one self-contained page with no build step and no dependency. Steer the trolley, drop the cable, and watch the claw swing before it grips.
 
@@ -12,6 +12,86 @@ Live here: https://fiji-flower.github.io/heaven-with-a-coin-slot/
 - Claw Physics Laboratory 001 (prototype): https://fiji-flower.github.io/claw-physics-laboratory/
 
 These two links also sit at the top of the page, next to the title.
+
+## Ghost Claw //10N.5 — Nacre Neural Current
+
+Seraph Chassis S-01. The cabinet is now a living part of the machine, and the arcade layer around it grew up with it.
+
+### 01 // The cabinet breathes
+
+I called this xenospinal architecture: a glass spine that carries light and motion instead of a printed decal.
+
+The Nacre Neural Current v4 has mirrored petals that fold and reopen every 9 seconds. They drift in opposite directions over a 72 second cycle. Petal roots follow the membrane around a packet of light that travels the spine every 48 seconds. Where two currents meet, they fade at the pane edges.
+
+| Control | What it does |
+| --- | --- |
+| Engraving motion | Current hybrid, Archive 010 Motif Bloom, or Archive 009 Vertebral relic. |
+| Engraving family | Vertebral relic, Seraph carapace, or Thorn constellation. |
+| Motif morph | 32% default. At 0 the engraving freezes. |
+| Prismatic optics | 65% default. At 0 the prismatic reflections stop. |
+| Reactive chrome | 65% default. |
+
+The interface ornaments stay still. Only the glass engraving moves. Every setting here is cosmetic, and Archive 009 and 010 keep both older engraving systems, so the look I built before is still in the machine.
+
+### 02 // The equipment cache
+
+The modules moved into a cache panel. Press M, or use the button, and pick a boost for the next drop. There is no cost until you drop.
+
+| Module | Cost | Effect |
+| --- | --- | --- |
+| ∿ Tide Anchor | 2 | Extra cable damping while armed and through the catch. |
+| ◎ Halo Lock | 2 | 38% more grip capacity for the next drop. |
+| ↗ Soft Ascension | 1 | Slower ascent and chute travel, so the load changes less. |
+| ☾ Velvet Descent | 2 | 44% slower descent, so the cable has more time to settle. Unlocks with Little Trio. |
+| ✿ Triad Bloom | 2 | 550 ms more closure time for all three jaws. Unlocks with Trinity Contact. |
+| ≋ Stillwater Hymn | 3 | Fusion of Tide Anchor and Soft Ascension. |
+| ⌘ Seraph Circuit | 3 | Fusion of Halo Lock and Soft Ascension. |
+
+The last two are fusion modules. You see the recipe only after you recover a prize with each part, so the cache has something to find. You still start with 3 credits, and each eligible prize pays 2.
+
+### 03 // Eighteen milestones
+
+The archive now holds 18 achievements. Some are about the machine, some are about technique, and some are about luck with a steady hand.
+
+| Milestone | Requirement |
+| --- | --- |
+| ✧ First Contact | Win your first plushie. |
+| ◇ Little Trio | Win three different plushie types. |
+| ✿ Little Heaven | Win all five plushie types. |
+| ⌬ Ghost Pilot | Win on Expert without a power-up. |
+| ↗ In the Groove | Win three in a row without a power-up. |
+| ☽ Comeback | Win without a power-up after three misses in a row. |
+| ∿ Pendulum Whisperer | Win after a drop during a swing of 15° or more, without a power-up. |
+| △ Trinity Contact | Win after a grip with all three fingers, without a power-up. |
+| ⚡ Power On | Win using any power-up. |
+| ⌘ Harmonic Fusion | Win using a combined power-up. |
+| ✦ Anomaly | Win using a rare power-up. |
+| ⊙ Stillpoint | Swing the claw, let it settle, then drop without a power-up. No win needed. |
+| ⤨ Cross-Current | Win after a drop with a swing along both axes, without a power-up. |
+| ∿ Storm Rider | Win after a drop during a swing of 30° or more, without a power-up. |
+| △ Equal Devotion | Win after sharing the load evenly across all three fingers, without a power-up. |
+| ♡ Grip Rescue | Win after a strained grip relaxes, without a power-up. |
+| ✧ Soft Carry | Win after a steady carry with low grip strain, without a power-up. |
+| ⌬ Two-Finger Hold | Win after holding a plushie with exactly two fingers for a moment, without a power-up. |
+
+Engineering view now shows live technique numbers: swing peak, stillness time, balanced jaw time, load peak, drop angle and drop X / Z. You can see how close a drop came to a milestone instead of guessing.
+
+### 04 // The interface atelier
+
+The achievement toast has its own workbench. Pick a real event or a test event, then try a silhouette, a crest, a rarity treatment, a trace animation, a duration and an intensity. Turn on Apply to real unlocks and that design shows up when you earn the medal.
+
+The atelier is preview only. It never gives achievements or credits.
+
+### 05 // Sound
+
+The sound engine is the same procedural one. The page now arms audio for you: sound starts at your first click or key press, and the button reads Start audio until then. The top strip shows Audio armed so you know the state.
+
+| Audio channel | Default |
+| --- | --- |
+| Master volume | 99% |
+| Mechanical sounds | 81% |
+| Fabric and impacts | 88% |
+| Reward chimes | 77% |
 
 ## Ghost Claw //06 — 01 // Achievement archive
 
